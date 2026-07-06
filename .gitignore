@@ -1,0 +1,14 @@
+# Chaves privadas e formatos comuns
+*.pem
+*.key
+*.ppk
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+
+# Arquivos locais do sistema/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
